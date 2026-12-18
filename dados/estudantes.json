@@ -1,0 +1,119 @@
+[
+    {
+        "codigo": "111.222.333-44",
+        "senha": "190510",
+        "nome": "Renato Macêdo de Carvalho",
+        "objetivo": "Ganho de peso",
+        "treinos": [
+            {
+                "nome": "Treino A - peito, tríceps e ombro",
+                "exercicios": [
+                    {
+                        "nome": "Crucifixo",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Supino inclinado",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Supino declinado",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Tríceps frances",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Tríceps na barra",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Elevação lateral",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Desenvolvimento",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    }
+                ]
+            },
+            {
+                "nome": "Treino B - costas e bíceps",
+                "exercicios": [
+                    {
+                        "nome": "Puxada alta",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Remada baixa",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Remada curvada",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Biceps no banco",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Rosca martelo",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    }
+                ]
+            },
+            {
+                "nome": "Treino C - pernas",
+                "exercicios": [
+                    {
+                        "nome": "Agachamento",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Legpress",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Cadeira extensora",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },{
+                        "nome": "Adutora",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Mesa flexora",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Cadeira flexora",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    },
+                    {
+                        "nome": "Panturilha em pé",
+                        "series": 3,
+                        "repeticoes": "8-10"
+                    }
+                ]
+            }
+        ]
+    }
+]
